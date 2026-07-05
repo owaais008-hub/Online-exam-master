@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hire elite US subject specialists to take your online exams, quizzes, and proctored tests. 100% Confidential, A+ Guaranteed, Money-back assurance.">
+  <title>Online Exam Master | Elite Experts for Your Online Tests</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-badge">
+        <i class="fas fa-shield-halved"></i> 100% Encrypted &amp; Confidential
+      </div>
+      <div class="top-bar-links">
+        <a href="mailto:info.onlineexammaster@gmail.com">
+          <i class="far fa-envelope"></i> info.onlineexammaster@gmail.com
+        </a>
+        <a href="tel:+17545447126">
+          <i class="fas fa-phone"></i> +1 (754) 544-7126
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header id="main-header">
+    <div class="container header-inner">
+
+      <a href="#" class="logo">
+        <div class="logo-icon-wrap"><i class="fas fa-graduation-cap"></i></div>
+        <div class="logo-text">Online<span>ExamMaster</span></div>
+      </a>
+
+      <nav class="nav-links" id="nav-menu">
+        <a href="#home"         class="nav-link active">Home</a>
+        <a href="#about"        class="nav-link">About</a>
+        <a href="#platforms"    class="nav-link">Platforms</a>
+        <a href="#subjects"     class="nav-link">Subjects</a>
+        <a href="#testimonials" class="nav-link">Reviews</a>
+        <a href="#faq"          class="nav-link">FAQ</a>
+        <!-- Mobile only CTAs -->
+        <div class="mobile-ctas" style="display:none;">
+          <a href="tel:+17545447126" class="btn btn-outline">
+            <i class="fas fa-phone"></i> Call Now
+          </a>
+          <button onclick="openLiveChat()" class="btn btn-primary">
+            <i class="fab fa-whatsapp"></i> WhatsApp
+          </button>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+17545447126" class="btn btn-outline btn-nav">
+          <i class="fas fa-phone"></i> +1 (754) 544-7126
+        </a>
+        <button onclick="openLiveChat()" class="btn btn-primary btn-nav">
+          <i class="fab fa-whatsapp"></i> Get Free Help
+        </button>
+      </div>
+
+      <div class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container">
+
+      <!-- Left Content -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fas fa-award"></i>&nbsp; #1 Rated Exam Help Service in the US
+        </div>
+
+        <h1 class="hero-title">
+          Take My Online Exam<br>
+          <span class="highlight">For Me — Guaranteed A/B</span>
+        </h1>
+
+        <p class="hero-desc">
+          Stressed about your upcoming test? Our elite panel of <strong>PhD &amp; Master's specialists</strong> takes your online exams safely, confidentially, and with a grade guarantee — or your money back.
+        </p>
+
+        <div class="hero-actions">
+          <button onclick="openLiveChat()" class="btn btn-primary btn-lg">
+            <i class="fab fa-whatsapp"></i> Free Inquiry Now
+          </button>
+          <a href="tel:+17545447126" class="btn btn-secondary btn-lg">
+            <i class="fas fa-phone"></i> Call Us
+          </a>
+        </div>
+
+        <div class="trust-strip">
+          <div class="trust-badge">
+            <div class="trust-badge-icon"><i class="fas fa-user-shield"></i></div>
+            <div class="trust-badge-text">
+              <strong>100% Confidential</strong>
+              <span>IP masking &amp; privacy</span>
+            </div>
+          </div>
+          <div class="trust-badge">
+            <div class="trust-badge-icon"><i class="fas fa-rotate-left"></i></div>
+            <div class="trust-badge-text">
+              <strong>Money-Back</strong>
+              <span>If grade not met</span>
+            </div>
+          </div>
+          <div class="trust-badge">
+            <div class="trust-badge-icon"><i class="fas fa-headset"></i></div>
+            <div class="trust-badge-text">
+              <strong>24/7 Support</strong>
+              <span>Always available</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Card -->
+      <div class="hero-card">
+        <div class="hero-card-header">
+          <h3>Get Free Help Today</h3>
+          <p>Connect with a PhD specialist in under 5 minutes.</p>
+        </div>
+
+        <form id="hero-inquiry-form">
+          <div class="form-group">
+            <label class="form-label" for="exam-name">Exam / Subject Name</label>
+            <input type="text" id="exam-name" class="form-input" placeholder="e.g. ATI TEAS, Pearson Math" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="exam-date">Exam Date</label>
+            <input type="date" id="exam-date" class="form-input" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="contact">WhatsApp or Email</label>
+            <input type="text" id="contact" class="form-input" placeholder="Your contact info" required>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">
+            <i class="fas fa-paper-plane"></i> Match Me With an Expert
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <div class="stats-bar" id="stats-bar">
+    <div class="container">
+      <div class="stat-item">
+        <div class="stat-num" data-target="5000">0</div>
+        <div class="stat-lbl">Exams Completed</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-target="10000">0</div>
+        <div class="stat-lbl">Students Helped</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-target="75">0</div>
+        <div class="stat-lbl">PhD Specialists</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-target="95">0</div>
+        <div class="stat-lbl">Success Rate</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+
+      <div class="about-content">
+        <span class="eyebrow">Who We Are</span>
+        <h2 class="section-title">Your Trusted Academic Partner</h2>
+        <p class="section-sub">
+          At Online Exam Master, we understand the pressure of balancing school, work, and life. Our team of qualified specialists handles your online exams safely and professionally so you can focus on what matters.
+        </p>
+        <div class="about-features">
+          <div class="about-feature">
+            <div class="about-feature-icon"><i class="fas fa-user-tie"></i></div>
+            <div>
+              <h4>PhD &amp; Post-Graduate Experts</h4>
+              <p>Every exam is handled by a subject matter specialist with proven academic credentials and testing experience.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon"><i class="fas fa-lock"></i></div>
+            <div>
+              <h4>Undetected &amp; Confidential</h4>
+              <p>We use residential IP masking and advanced safety protocols to ensure your identity is never compromised.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon"><i class="fas fa-star"></i></div>
+            <div>
+              <h4>Grade Guarantee</h4>
+              <p>We guarantee an A or B grade. If we don't deliver, you get a full refund — no questions asked.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-panel">
+        <h3>No More Test Anxiety.</h3>
+        <p>Tell us your exam details and we'll match you with the best expert for your subject and platform in minutes.</p>
+        <div class="check-list">
+          <div class="check-item"><i class="fas fa-circle-check"></i> 24/7 Live Support Coverage</div>
+          <div class="check-item"><i class="fas fa-circle-check"></i> Residential IP Setup for Any Proctor</div>
+          <div class="check-item"><i class="fas fa-circle-check"></i> Secure &amp; Encrypted Payments</div>
+          <div class="check-item"><i class="fas fa-circle-check"></i> A/B Grade Guaranteed or Full Refund</div>
+          <div class="check-item"><i class="fas fa-circle-check"></i> Results Delivered to Your Portal</div>
+        </div>
+        <button onclick="openLiveChat()" class="btn btn-white" style="width:100%;">
+          <i class="far fa-comment-dots"></i> Get Free Grade Estimate
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PLATFORMS -->
+  <section class="platforms section" id="platforms">
+    <div class="container">
+      <div class="section-header center">
+        <span class="eyebrow">Platform Support</span>
+        <h2 class="section-title">We Work With All Testing Platforms</h2>
+        <p class="section-sub">Our specialists are trained to handle assessments across every major proctoring service and university system.</p>
+      </div>
+
+      <div class="platforms-grid">
+        <div class="platform-card">
+          <div class="platform-icon"><i class="fas fa-ban"></i></div>
+          <h3>Respondus Lockdown</h3>
+          <p>We handle Respondus quizzes, midterms, and finals securely and undetected.</p>
+        </div>
+        <div class="platform-card">
+          <div class="platform-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3>Pearson VUE</h3>
+          <p>Pass your Pearson VUE certifications and university assignments with expert support.</p>
+        </div>
+        <div class="platform-card">
+          <div class="platform-icon"><i class="fas fa-user-secret"></i></div>
+          <h3>ProctorU</h3>
+          <p>Expert help during live webcam-monitored ProctorU sessions, clean and secure.</p>
+        </div>
+        <div class="platform-card">
+          <div class="platform-icon"><i class="fas fa-desktop"></i></div>
+          <h3>Proctorio</h3>
+          <p>We handle Proctorio browser exams past algorithmic tracking with guaranteed grades.</p>
+        </div>
+        <div class="platform-card">
+          <div class="platform-icon"><i class="fas fa-fingerprint"></i></div>
+          <h3>PSI Exams</h3>
+          <p>Reliable assistance for professional PSI licensures and technical assessments.</p>
+        </div>
+        <div class="platform-card">
+          <div class="platform-icon"><i class="fas fa-video"></i></div>
+          <h3>Examity</h3>
+          <p>We take your live-monitored or automated Examity tests to deliver outstanding results.</p>
+        </div>
+        <div class="platform-card">
+          <div class="platform-icon"><i class="fas fa-lock-open"></i></div>
+          <h3>HonorLock</h3>
+          <p>Verified protocols to bypass HonorLock monitoring safely and get top scores.</p>
+        </div>
+        <div class="platform-card">
+          <div class="platform-icon"><i class="fas fa-book-open"></i></div>
+          <h3>Examplify</h3>
+          <p>Full exam support for offline and online Examplify assessments across all fields.</p>
+        </div>
+        <div class="platform-card">
+          <div class="platform-icon"><i class="fas fa-chalkboard-user"></i></div>
+          <h3>SmarterProctoring</h3>
+          <p>Expert scheduling assistance to ensure you pass without any tracking flags.</p>
+        </div>
+        <div class="platform-card">
+          <div class="platform-icon"><i class="fas fa-tablet-screen-button"></i></div>
+          <h3>DigiExam</h3>
+          <p>Top marks assistance for DigiExam school and college assessments nationwide.</p>
+        </div>
+        <div class="platform-card">
+          <div class="platform-icon"><i class="fas fa-database"></i></div>
+          <h3>Examsoft</h3>
+          <p>Custom support for nursing, pharmacy, and law exams on Examsoft software.</p>
+        </div>
+        <div class="platform-card">
+          <div class="platform-icon"><i class="fas fa-shield-halved"></i></div>
+          <h3>ExamShield</h3>
+          <p>Ensure passing grades on PeopleCert/ExamShield certification systems.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why-us section" id="why-us">
+    <div class="container">
+      <div class="section-header center">
+        <span class="eyebrow">Why Choose Us</span>
+        <h2 class="section-title">The Smarter Way to Handle Your Exams</h2>
+        <p class="section-sub">Thousands of students across the US trust us every semester. Here's what makes us different.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-chart-line"></i></div>
+          <h3>Proven Grade Results</h3>
+          <p>Our experts study the guidelines, review past tests, and prep thoroughly so your exam is done right — every single time.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-spa"></i></div>
+          <h3>Zero Stress Process</h3>
+          <p>Skip the late-night panic. We handle quizzes and final exams while you rest, work, or spend time with family.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-shield-halved"></i></div>
+          <h3>Safe &amp; Undetectable</h3>
+          <p>Advanced residential IPs and secure browser protocols ensure you're never flagged by any proctoring system.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-user-graduate"></i></div>
+          <h3>Subject Specialists</h3>
+          <p>From nursing and law to math and engineering — we have a dedicated expert for every academic field.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-bolt"></i></div>
+          <h3>Fast Matching</h3>
+          <p>Share your exam details and we match you with the right expert in under 5 minutes, any time of day.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-rotate-left"></i></div>
+          <h3>Money-Back Guarantee</h3>
+          <p>If we don't achieve the agreed grade, you receive a 100% full refund. Your satisfaction is our commitment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBJECTS -->
+  <section class="subjects section" id="subjects">
+    <div class="container">
+      <div class="section-header center">
+        <span class="eyebrow">Subject Coverage</span>
+        <h2 class="section-title">Experts in Every Academic Subject</h2>
+        <p class="section-sub">No exam is too complex. We have dedicated specialists across every major discipline.</p>
+      </div>
+
+      <div class="subjects-grid">
+        <div class="subject-card">
+          <div class="subject-icon"><i class="fas fa-user-nurse"></i></div>
+          <h3>Nursing</h3>
+          <p>HESI, NCLEX, and nursing course exams.</p>
+        </div>
+        <div class="subject-card">
+          <div class="subject-icon"><i class="fas fa-stethoscope"></i></div>
+          <h3>ATI TEAS</h3>
+          <p>Nursing entrance and allied health exams.</p>
+        </div>
+        <div class="subject-card">
+          <div class="subject-icon"><i class="fas fa-dna"></i></div>
+          <h3>Biology</h3>
+          <p>Microbiology, genetics, and anatomy.</p>
+        </div>
+        <div class="subject-card">
+          <div class="subject-icon"><i class="fas fa-flask"></i></div>
+          <h3>Chemistry</h3>
+          <p>Organic, biochemistry, and lab tests.</p>
+        </div>
+        <div class="subject-card">
+          <div class="subject-icon"><i class="fas fa-calculator"></i></div>
+          <h3>Mathematics</h3>
+          <p>Algebra, calculus, and geometry.</p>
+        </div>
+        <div class="subject-card">
+          <div class="subject-icon"><i class="fas fa-chart-pie"></i></div>
+          <h3>Statistics</h3>
+          <p>Probability, data analysis, regression.</p>
+        </div>
+        <div class="subject-card">
+          <div class="subject-icon"><i class="fas fa-atom"></i></div>
+          <h3>Physics</h3>
+          <p>Mechanics, thermodynamics, electromagnetism.</p>
+        </div>
+        <div class="subject-card">
+          <div class="subject-icon"><i class="fas fa-brain"></i></div>
+          <h3>Psychology</h3>
+          <p>Cognitive, behavioral, clinical exams.</p>
+        </div>
+        <div class="subject-card">
+          <div class="subject-icon"><i class="fas fa-scale-balanced"></i></div>
+          <h3>Law</h3>
+          <p>Contracts, torts, and criminal law.</p>
+        </div>
+        <div class="subject-card">
+          <div class="subject-icon"><i class="fas fa-gears"></i></div>
+          <h3>Engineering</h3>
+          <p>Mechanical, electrical, civil, software.</p>
+        </div>
+        <div class="subject-card">
+          <div class="subject-icon"><i class="fas fa-compass-drafting"></i></div>
+          <h3>Architecture</h3>
+          <p>Design principles, structural plans.</p>
+        </div>
+        <div class="subject-card">
+          <div class="subject-icon"><i class="fas fa-user-astronaut"></i></div>
+          <h3>Astronomy</h3>
+          <p>Cosmology and planetary science.</p>
+        </div>
+        <div class="subject-card">
+          <div class="subject-icon"><i class="fas fa-wheat-awn"></i></div>
+          <h3>Agriculture</h3>
+          <p>Soil science, agronomy, botany.</p>
+        </div>
+        <div class="subject-card">
+          <div class="subject-icon"><i class="fas fa-eye"></i></div>
+          <h3>Proctored Exams</h3>
+          <p>High-stakes technical assistance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div>
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">"I was so relieved when the team took my online exam. They got me a great grade and saved me so much stress. Highly recommend to anyone overwhelmed with school."</p>
+          </div>
+          <div class="reviewer">
+            <div class="reviewer-avatar" style="background: linear-gradient(135deg, #F59E0B, #EF4444);">JD</div>
+            <div>
+              <h4>Jessica D.</h4>
+              <span>Nursing Student, Texas</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div>
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Really impressed with how professional and fast they were. Got a B+ on my engineering midterm. Communication was smooth and the whole process felt completely safe."</p>
+          </div>
+          <div class="reviewer">
+            <div class="reviewer-avatar" style="background: linear-gradient(135deg, #2563EB, #06B6D4);">MK</div>
+            <div>
+              <h4>Michael K.</h4>
+              <span>Engineering Major, California</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div>
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">"They handled my final exam perfectly. I was panicking but they made everything simple. Got an A and my professor had no idea. Would definitely use again."</p>
+          </div>
+          <div class="reviewer">
+            <div class="reviewer-avatar" style="background: linear-gradient(135deg, #7C3AED, #A855F7);">AR</div>
+            <div>
+              <h4>Ashley R.</h4>
+              <span>Pre-Med Student, Florida</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works section" id="how-it-works">
+    <div class="container">
+      <div class="section-header center">
+        <span class="eyebrow">Our Process</span>
+        <h2 class="section-title">How It Works — 4 Simple Steps</h2>
+        <p class="section-sub">Getting started takes less than 5 minutes. We handle the rest.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <div class="step-icon-wrap"><i class="far fa-comments"></i></div>
+          <h3>Get In Touch</h3>
+          <p>Share your exam name, platform, date, and any requirements. We review it immediately.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <div class="step-icon-wrap"><i class="fas fa-user-check"></i></div>
+          <h3>Meet Your Expert</h3>
+          <p>We match you with a PhD specialist who holds a degree in your exact subject field.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <div class="step-icon-wrap"><i class="fas fa-shield-halved"></i></div>
+          <h3>Secure Setup</h3>
+          <p>Share credentials safely. We configure IP matching for your institution's browser system.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">4</div>
+          <div class="step-icon-wrap"><i class="fas fa-trophy"></i></div>
+          <h3>Relax &amp; Ace It</h3>
+          <p>We take the exam. Your A/B grade is delivered directly to your student portal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq section" id="faq">
+    <div class="container">
+      <div class="section-header center">
+        <span class="eyebrow">FAQ</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-sub">Everything you need to know about our exam help service.</p>
+      </div>
+
+      <div class="faq-wrap">
+        <div class="faq-item">
+          <button class="faq-btn">
+            <h3>How does your online exam help service work?</h3>
+            <span class="faq-chevron"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-content">Contact us with your exam details, platform, and date. We match you with the right subject expert, set up a secure IP environment, and take the exam on your behalf with guaranteed results.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn">
+            <h3>Is this service safe from proctor detection?</h3>
+            <span class="faq-chevron"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-content">Yes. We use advanced residential IP routing matched to your exact city and location. This ensures all proctoring systems — HonorLock, Proctorio, Respondus — see only standard, expected login behavior.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn">
+            <h3>What is your grade guarantee policy?</h3>
+            <span class="faq-chevron"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-content">We guarantee an A or B grade on every exam we handle. If we fail to achieve the agreed grade, we issue a 100% full refund — no conditions, no delays.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn">
+            <h3>Which testing platforms do you support?</h3>
+            <span class="faq-chevron"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-content">We support all major platforms including Respondus LockDown Browser, Pearson VUE, ProctorU, Proctorio, HonorLock, PSI, Examity, Examsoft, DigiExam, Examplify, and many more.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn">
+            <h3>How are payments processed?</h3>
+            <span class="faq-chevron"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-content">All payments go through encrypted, secure gateways. We provide transparent pricing upfront based on your subject complexity and exam duration — no hidden fees.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner" id="contact">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Ready to Ace Your Next Exam?</h2>
+        <p>Join thousands of students who trust Online Exam Master to deliver top grades safely and confidentially. Get started in minutes.</p>
+        <div class="cta-actions">
+          <button onclick="openLiveChat()" class="btn btn-white btn-lg">
+            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+          </button>
+          <a href="tel:+17545447126" class="btn btn-outline btn-lg" style="border-color:rgba(255,255,255,0.3);color:#fff;">
+            <i class="fas fa-phone"></i> Call Us Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div>
+          <div class="footer-logo">
+            <div class="logo-icon-wrap"><i class="fas fa-graduation-cap"></i></div>
+            <div class="footer-logo-text">Online<span>ExamMaster</span></div>
+          </div>
+          <p class="footer-desc">
+            With Online Exam Master, exams are no longer stressful. Our experienced panel of specialists ensures your tests are completed perfectly with guaranteed grades.
+          </p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/profile.php?id=61591026538335" target="_blank" class="social-btn" aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com/onlineexammaster/" target="_blank" class="social-btn" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#platforms">Platforms</a></li>
+            <li><a href="#subjects">Subjects</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Exams -->
+        <div class="footer-col">
+          <h4>Popular Exams</h4>
+          <ul class="footer-links">
+            <li><a href="#subjects">ATI TEAS Exam</a></li>
+            <li><a href="#subjects">Nursing &amp; NCLEX</a></li>
+            <li><a href="#subjects">Math &amp; Algebra</a></li>
+            <li><a href="#subjects">Science &amp; Chemistry</a></li>
+            <li><a href="#platforms">Lockdown Exams</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div class="contact-info">
+                <strong>Phone</strong>
+                <a href="https://wa.me/17545447126" target="_blank">+1 (754) 544-7126</a>
+              </div>
+            </div>
+            <div class="footer-contact-item">
+              <div class="contact-icon"><i class="far fa-envelope"></i></div>
+              <div class="contact-info">
+                <strong>Email</strong>
+                <a href="mailto:info.onlineexammaster@gmail.com">info.onlineexammaster@gmail.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">© 2026 Online Exam Master. All rights reserved.</p>
+        <p class="disclaimer">Disclaimer: Services from Online Exam Master are intended for reference and study assistance purposes only.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/17545447126" target="_blank" class="floating-wa" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>
